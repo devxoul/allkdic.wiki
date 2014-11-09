@@ -8,9 +8,8 @@ Build
 Update appcast.xml
 ------------------
 
-1. Sign update with `sign_update.rb to generate hash.
+1. Sign update with `sign_update.rb` to generate hash.
 2. Update `appcast.xml`.
-
 
 Alpha test
 ----------
