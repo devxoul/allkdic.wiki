@@ -22,6 +22,6 @@ Alpha test
 Draft a new release
 -------------------
 
-1. Drat a new release in GitHub repository and upload `Allkdic.X.Y.Z.app.zip`.
+1. Drat a new release in GitHub repository and upload `Allkdic-X.Y.Z.app.zip`.
 2. Commit changes and add tag.
 3. Push it to master, and publish release quickly.
